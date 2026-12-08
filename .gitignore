@@ -12,3 +12,5 @@ appsettings.Local.json
 *.jks
 *.apk
 TestResults/
+
+CrashLog.txt
