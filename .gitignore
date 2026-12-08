@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+.env
+.env.*
+appsettings.Local.json
+*.db3
+*.db3-*
+*.keystore
+*.jks
+*.apk
+TestResults/

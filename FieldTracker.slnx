@@ -1,0 +1,1 @@
+<Solution><Project Path="FieldTracker.Core/FieldTracker.Core.csproj"/><Project Path="FieldTracker.API/FieldTracker.API.csproj"/><Project Path="FieldTracker.Mobile/FieldTracker.Mobile.csproj"/><Project Path="FieldTracker.Tests/FieldTracker.Tests.csproj"/></Solution>

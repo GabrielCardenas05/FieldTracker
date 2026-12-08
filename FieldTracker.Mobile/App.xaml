@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" x:Class="FieldTracker.Mobile.App">
+<Application.Resources><ResourceDictionary>
+<Color x:Key="Navy">#102A43</Color><Color x:Key="Teal">#0D9488</Color>
+<Style TargetType="ContentPage"><Setter Property="BackgroundColor" Value="#F1F5F9"/></Style>
+<Style TargetType="Label"><Setter Property="TextColor" Value="#102A43"/><Setter Property="FontSize" Value="15"/></Style>
+<Style TargetType="Button"><Setter Property="BackgroundColor" Value="#0D9488"/><Setter Property="TextColor" Value="White"/><Setter Property="CornerRadius" Value="10"/><Setter Property="MinimumHeightRequest" Value="45"/></Style>
+<Style TargetType="Entry"><Setter Property="TextColor" Value="#102A43"/><Setter Property="PlaceholderColor" Value="#64748B"/></Style>
+<Style TargetType="Editor"><Setter Property="TextColor" Value="#102A43"/><Setter Property="PlaceholderColor" Value="#64748B"/></Style>
+<Style TargetType="Picker"><Setter Property="TextColor" Value="#102A43"/><Setter Property="TitleColor" Value="#64748B"/></Style>
+</ResourceDictionary></Application.Resources></Application>

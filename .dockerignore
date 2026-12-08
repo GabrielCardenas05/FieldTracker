@@ -1,0 +1,8 @@
+.git
+.vs
+**/bin
+**/obj
+**/*.apk
+**/*.db3
+.env
+.env.*
